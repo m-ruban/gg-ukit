@@ -71,7 +71,7 @@ html {
 }
 
 :focus-visible {
-    outline: 2px solid #DB9D39;
+    outline: 2px solid #DEDEDE;
     outline-offset: 3px;
 }
 
