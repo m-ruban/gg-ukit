@@ -5,7 +5,7 @@
         "hhru/less-variable-value-disallowed-list": null,
         "shorthand-property-no-redundant-values": [true, { "ignore": ["four-into-three-edge-values"] }],
         "declaration-property-value-allowed-list": {
-            "font-family": ["Montserrat, sans-serif", "Montserrat", "'Open Sans', sans-serif", "'Open Sans'"]
+            "font-family": ["'IBM Plex Sans', sans-serif", "'IBM Plex Sans'"]
         },
         "declaration-property-value-disallowed-list": null,
         "at-rule-allowed-list": ["media", "keyframes", "import", "font-face"]

@@ -1,7 +1,13 @@
 const gulp = require('gulp');
 const cached = require('gulp-cached');
 
-const FILES_GLOB = ['src/**/styles/**/*.less', 'src/**/*.woff', 'src/**/*.svg', './README.md'];
+const FILES_GLOB = [
+    'src/**/styles/**/*.less',
+    'src/**/*.woff2',
+    'src/styles/woff/OFL.txt',
+    'src/**/*.svg',
+    './README.md',
+];
 
 function rawCopy() {
     return gulp
