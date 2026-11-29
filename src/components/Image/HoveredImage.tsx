@@ -11,12 +11,6 @@ const HoveredImage: FC<HoveredImageProps> = ({ src, alt, noted, hoverView, loadi
     return (
         <div className="gg-hovered-img" {...props}>
             <Image src={src} alt={alt} noted={noted} loading={loading} wrapped />
-            <div className="gg-hovered-img-overlay">
-                <div className="gg-hovered-img-overlay-content">
-                    {alt && <div className="gg-hovered-img-alt">{alt}</div>}
-                    <div className="gg-hovered-img-hover-view">{hoverView}</div>
-                </div>
-            </div>
             <div className="gg-hovered-img-mobile-hover-view">
                 <div className="gg-hovered-img-mobile-hover-view-content">{hoverView}</div>
             </div>
