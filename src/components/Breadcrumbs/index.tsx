@@ -21,10 +21,8 @@ const Breadcrumbs: FC<BreadcrumbsProp> = ({ links, linkType }: BreadcrumbsProp) 
         {links.map(({ href, title }, index) => (
             <div key={`${href}_${index}`} className="gg-breadcrumbs-item">
                 {index === 0 && (
-                    <a href={href}>
-                        <span className="gg-breadcrumbs-home">
-                            <HomeAlt color={Colors.Secondary} />
-                        </span>
+                    <a className="gg-breadcrumbs-home-link" href={href}>
+                        <HomeAlt color={Colors.Secondary} />
                     </a>
                 )}
                 {index !== 0 && <ArrowRight color={Colors.Secondary} />}

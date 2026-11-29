@@ -19,8 +19,12 @@
     align-items: center;
 }
 
-.gg-breadcrumbs-home {
-    margin-right: 5px;
+.gg-breadcrumbs-home-link {
+    line-height: 0;
+
+    @media @screen-gt-xs {
+        margin-right: 6px;
+    }
 }
 
 .gg-breadcrumbs-link-hide-xs {
@@ -32,5 +36,5 @@
 }
 
 .gg-breadcrumbs-text {
-    font-size: 14px;
+    font-size: 16px;
 }
